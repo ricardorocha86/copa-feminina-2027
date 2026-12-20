@@ -7,9 +7,9 @@ Suíte modular em **R** (pronta para rodar no **Google Colab**, sem montar o Goo
 | Notebook | Descrição | Abrir no Colab |
 | :--- | :--- | :---: |
 | `Gerar_Dados_Copa_Feminina_2027.ipynb` | Gera as duas planilhas de entrada (`tabela_mestra` e `tabela_jogos`) em CSV e Excel | [Abrir](https://colab.research.google.com/github/ricardorocha86/copa-feminina-2027/blob/main/Gerar_Dados_Copa_Feminina_2027.ipynb) |
-| `Simulacao_Copa_Feminina_2027_em_R.ipynb` | Versão didática passo a passo, enxuta e direta ao ponto (com desempate de grupo simplificado) | [Abrir](https://colab.research.google.com/github/ricardorocha86/copa-feminina-2027/blob/main/Simulacao_Copa_Feminina_2027_em_R.ipynb) |
-| `Simulacao_Copa_Feminina_2027_Otimizada.ipynb` | Motor vetorizado em Base R (~780× mais rápido; 1.000.000 de Copas em ~17,6 s, com confronto direto oficial) | [Abrir](https://colab.research.google.com/github/ricardorocha86/copa-feminina-2027/blob/main/Simulacao_Copa_Feminina_2027_Otimizada.ipynb) |
-| `Simulacao_Copa_Feminina_2027_Super_Otimizada.ipynb` | Motor extremo em C++17 via `Rcpp` + OpenMP multi-core (Walker Alias $O(1)$ conjunto + `p_win_mm` analítico + *sorting network* + `-O3 -march=native`; default 10.000.000 de Copas) | [Abrir](https://colab.research.google.com/github/ricardorocha86/copa-feminina-2027/blob/main/Simulacao_Copa_Feminina_2027_Super_Otimizada.ipynb) |
+| `Simulacao_Copa_Feminina_2027_em_R.ipynb` | Versão didática passo a passo (~115 Copas/s; 10.000 em 86,8 s; est. 100.000 em ~14 min 28 s) | [Abrir](https://colab.research.google.com/github/ricardorocha86/copa-feminina-2027/blob/main/Simulacao_Copa_Feminina_2027_em_R.ipynb) |
+| `Simulacao_Copa_Feminina_2027_Otimizada.ipynb` | Motor vetorizado em Base R (~56.721 Copas/s; 1.000.000 em 17,63 s; est. 10.000.000 em ~2 min 56 s) | [Abrir](https://colab.research.google.com/github/ricardorocha86/copa-feminina-2027/blob/main/Simulacao_Copa_Feminina_2027_Otimizada.ipynb) |
+| `Simulacao_Copa_Feminina_2027_Super_Otimizada.ipynb` | Motor extremo em C++17 via `Rcpp` + OpenMP (~1.177.024 Copas/s; 10.000.000 em 8,50 s no Colab 2 threads; est. 1 bilhão em ~14 min 10 s) | [Abrir](https://colab.research.google.com/github/ricardorocha86/copa-feminina-2027/blob/main/Simulacao_Copa_Feminina_2027_Super_Otimizada.ipynb) |
 
 ## Planilhas de entrada (leitura direta no R)
 

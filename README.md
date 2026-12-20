@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner_copa_feminina_2027.png" alt="Copa do Mundo Feminina FIFA 2027 — Brasil" width="100%">
+</p>
+
 # Copa do Mundo Feminina FIFA 2027 — Simulação em R
 
 Suíte modular em **R** (pronta para rodar no **Google Colab**, sem montar o Google Drive) para simular a **Copa do Mundo Feminina FIFA 2027** usando **Logística do Elo** (`escala_elo = 800`, `bonus_sede = 60`, `media_gols = 3`) e modelo de **Poisson** independente.

@@ -27,3 +27,7 @@ tabela_jogos <- read.csv(paste0(url_base, "tabela_jogos_copa_feminina_2027.csv")
 - `tabela_jogos_copa_feminina_2027.csv` / `.xlsx`
 - `planilha_simulacoes_copa_feminina_2027.csv` / `.xlsx` (10.000 simulações, `Simulacao_Copa_Feminina_2027_em_R.ipynb`)
 - `planilha_simulacoes_100k_copa_feminina_2027.csv` / `.xlsx` (100.000 simulações, `Simulacao_Copa_Feminina_2027_Otimizada.ipynb`)
+
+## Referências
+
+- Hvattum, L. M., & Arntzen, H. (2010). *Using ELO ratings for match result prediction in association football*. International Journal of Forecasting, 26(3), 460–470. DOI: https://doi.org/10.1016/j.ijforecast.2009.10.002 — [PDF local](artigos/hvattum_arntzen_2010_elo_football.pdf)

@@ -25,5 +25,5 @@ tabela_jogos <- read.csv(paste0(url_base, "tabela_jogos_copa_feminina_2027.csv")
 
 - `tabela_mestra_copa_feminina_2027.csv` / `.xlsx`
 - `tabela_jogos_copa_feminina_2027.csv` / `.xlsx`
-- `planilha_simulacoes_copa_feminina_2027.csv` / `.xlsx` (1.000 simulações, notebook `02`)
+- `planilha_simulacoes_copa_feminina_2027.csv` / `.xlsx` (10.000 simulações, notebook `02`)
 - `planilha_simulacoes_100k_copa_feminina_2027.csv` / `.xlsx` (100.000 simulações, notebook `03`)

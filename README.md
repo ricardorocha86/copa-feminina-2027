@@ -6,9 +6,9 @@ Suíte modular em **R** (pronta para rodar no **Google Colab**, sem montar o Goo
 
 | Notebook | Descrição | Abrir no Colab |
 | :--- | :--- | :---: |
-| `01_Gerar_Dados_Copa_Feminina_2027.ipynb` | Gera as duas planilhas de entrada (`tabela_mestra` e `tabela_jogos`) em CSV e Excel | [Abrir](https://colab.research.google.com/github/ricardorocha86/copa-feminina-2027/blob/main/01_Gerar_Dados_Copa_Feminina_2027.ipynb) |
-| `02_Simulacao_Didatica_Copa_Feminina_2027.ipynb` | Versão didática passo a passo, enxuta e direta ao ponto (com desempate de grupo simplificado) | [Abrir](https://colab.research.google.com/github/ricardorocha86/copa-feminina-2027/blob/main/02_Simulacao_Didatica_Copa_Feminina_2027.ipynb) |
-| `03_Simulacao_Vetorizada_Copa_Feminina_2027.ipynb` | Motor vetorizado em Base R (~780× mais rápido; 100.000 Copas em ~1,8 s, com confronto direto oficial) | [Abrir](https://colab.research.google.com/github/ricardorocha86/copa-feminina-2027/blob/main/03_Simulacao_Vetorizada_Copa_Feminina_2027.ipynb) |
+| `Gerar_Dados_Copa_Feminina_2027.ipynb` | Gera as duas planilhas de entrada (`tabela_mestra` e `tabela_jogos`) em CSV e Excel | [Abrir](https://colab.research.google.com/github/ricardorocha86/copa-feminina-2027/blob/main/Gerar_Dados_Copa_Feminina_2027.ipynb) |
+| `Simulacao_Copa_Feminina_2027_em_R.ipynb` | Versão didática passo a passo, enxuta e direta ao ponto (com desempate de grupo simplificado) | [Abrir](https://colab.research.google.com/github/ricardorocha86/copa-feminina-2027/blob/main/Simulacao_Copa_Feminina_2027_em_R.ipynb) |
+| `Simulacao_Copa_Feminina_2027_Otimizada.ipynb` | Motor vetorizado em Base R (~780× mais rápido; 100.000 Copas em ~1,8 s, com confronto direto oficial) | [Abrir](https://colab.research.google.com/github/ricardorocha86/copa-feminina-2027/blob/main/Simulacao_Copa_Feminina_2027_Otimizada.ipynb) |
 
 ## Planilhas de entrada (leitura direta no R)
 
@@ -25,5 +25,5 @@ tabela_jogos <- read.csv(paste0(url_base, "tabela_jogos_copa_feminina_2027.csv")
 
 - `tabela_mestra_copa_feminina_2027.csv` / `.xlsx`
 - `tabela_jogos_copa_feminina_2027.csv` / `.xlsx`
-- `planilha_simulacoes_copa_feminina_2027.csv` / `.xlsx` (10.000 simulações, notebook `02`)
-- `planilha_simulacoes_100k_copa_feminina_2027.csv` / `.xlsx` (100.000 simulações, notebook `03`)
+- `planilha_simulacoes_copa_feminina_2027.csv` / `.xlsx` (10.000 simulações, `Simulacao_Copa_Feminina_2027_em_R.ipynb`)
+- `planilha_simulacoes_100k_copa_feminina_2027.csv` / `.xlsx` (100.000 simulações, `Simulacao_Copa_Feminina_2027_Otimizada.ipynb`)

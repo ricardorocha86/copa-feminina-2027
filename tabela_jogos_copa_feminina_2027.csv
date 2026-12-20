@@ -1,0 +1,65 @@
+"id_jogo","fase","grupo","rodada","chave","selecao_a","selecao_b","gols_a","gols_b","vencedora_penaltis"
+1,"Grupos","A",1,NA,"Brasil","Nova Zelândia",NA,NA,NA
+2,"Grupos","A",1,NA,"Coreia do Norte","Áustria",NA,NA,NA
+3,"Grupos","A",2,NA,"Brasil","Coreia do Norte",NA,NA,NA
+4,"Grupos","A",2,NA,"Nova Zelândia","Áustria",NA,NA,NA
+5,"Grupos","A",3,NA,"Brasil","Áustria",NA,NA,NA
+6,"Grupos","A",3,NA,"Nova Zelândia","Coreia do Norte",NA,NA,NA
+7,"Grupos","B",1,NA,"Inglaterra","Marrocos",NA,NA,NA
+8,"Grupos","B",1,NA,"Colômbia","Dinamarca",NA,NA,NA
+9,"Grupos","B",2,NA,"Inglaterra","Colômbia",NA,NA,NA
+10,"Grupos","B",2,NA,"Dinamarca","Marrocos",NA,NA,NA
+11,"Grupos","B",3,NA,"Inglaterra","Dinamarca",NA,NA,NA
+12,"Grupos","B",3,NA,"Marrocos","Colômbia",NA,NA,NA
+13,"Grupos","C",1,NA,"Espanha","Austrália",NA,NA,NA
+14,"Grupos","C",1,NA,"Malaui","Argentina",NA,NA,NA
+15,"Grupos","C",2,NA,"Espanha","Malaui",NA,NA,NA
+16,"Grupos","C",2,NA,"Austrália","Argentina",NA,NA,NA
+17,"Grupos","C",3,NA,"Espanha","Argentina",NA,NA,NA
+18,"Grupos","C",3,NA,"Austrália","Malaui",NA,NA,NA
+19,"Grupos","D",1,NA,"Canadá","China",NA,NA,NA
+20,"Grupos","D",1,NA,"Itália","Venezuela",NA,NA,NA
+21,"Grupos","D",2,NA,"Canadá","Itália",NA,NA,NA
+22,"Grupos","D",2,NA,"Venezuela","China",NA,NA,NA
+23,"Grupos","D",3,NA,"Canadá","Venezuela",NA,NA,NA
+24,"Grupos","D",3,NA,"China","Itália",NA,NA,NA
+25,"Grupos","E",1,NA,"Alemanha","Haiti",NA,NA,NA
+26,"Grupos","E",1,NA,"Coreia do Sul","Noruega",NA,NA,NA
+27,"Grupos","E",2,NA,"Alemanha","Coreia do Sul",NA,NA,NA
+28,"Grupos","E",2,NA,"Haiti","Noruega",NA,NA,NA
+29,"Grupos","E",3,NA,"Alemanha","Noruega",NA,NA,NA
+30,"Grupos","E",3,NA,"Haiti","Coreia do Sul",NA,NA,NA
+31,"Grupos","F",1,NA,"França","Islândia",NA,NA,NA
+32,"Grupos","F",1,NA,"Camarões","Jamaica",NA,NA,NA
+33,"Grupos","F",2,NA,"França","Camarões",NA,NA,NA
+34,"Grupos","F",2,NA,"Islândia","Jamaica",NA,NA,NA
+35,"Grupos","F",3,NA,"França","Jamaica",NA,NA,NA
+36,"Grupos","F",3,NA,"Islândia","Camarões",NA,NA,NA
+37,"Grupos","G",1,NA,"Japão","México",NA,NA,NA
+38,"Grupos","G",1,NA,"Holanda","Argélia",NA,NA,NA
+39,"Grupos","G",2,NA,"Japão","Holanda",NA,NA,NA
+40,"Grupos","G",2,NA,"México","Argélia",NA,NA,NA
+41,"Grupos","G",3,NA,"Japão","Argélia",NA,NA,NA
+42,"Grupos","G",3,NA,"México","Holanda",NA,NA,NA
+43,"Grupos","H",1,NA,"Estados Unidos","Filipinas",NA,NA,NA
+44,"Grupos","H",1,NA,"Irlanda","Suécia",NA,NA,NA
+45,"Grupos","H",2,NA,"Estados Unidos","Irlanda",NA,NA,NA
+46,"Grupos","H",2,NA,"Filipinas","Suécia",NA,NA,NA
+47,"Grupos","H",3,NA,"Estados Unidos","Suécia",NA,NA,NA
+48,"Grupos","H",3,NA,"Filipinas","Irlanda",NA,NA,NA
+49,"Oitavas",NA,NA,"1A x 2B",NA,NA,NA,NA,NA
+50,"Oitavas",NA,NA,"1C x 2D",NA,NA,NA,NA,NA
+51,"Oitavas",NA,NA,"1B x 2A",NA,NA,NA,NA,NA
+52,"Oitavas",NA,NA,"1D x 2C",NA,NA,NA,NA,NA
+53,"Oitavas",NA,NA,"1E x 2F",NA,NA,NA,NA,NA
+54,"Oitavas",NA,NA,"1G x 2H",NA,NA,NA,NA,NA
+55,"Oitavas",NA,NA,"1F x 2E",NA,NA,NA,NA,NA
+56,"Oitavas",NA,NA,"1H x 2G",NA,NA,NA,NA,NA
+57,"Quartas",NA,NA,"V49 x V50",NA,NA,NA,NA,NA
+58,"Quartas",NA,NA,"V53 x V54",NA,NA,NA,NA,NA
+59,"Quartas",NA,NA,"V51 x V52",NA,NA,NA,NA,NA
+60,"Quartas",NA,NA,"V55 x V56",NA,NA,NA,NA,NA
+61,"Semifinal",NA,NA,"V57 x V58",NA,NA,NA,NA,NA
+62,"Semifinal",NA,NA,"V59 x V60",NA,NA,NA,NA,NA
+63,"Terceiro_Lugar",NA,NA,"P61 x P62",NA,NA,NA,NA,NA
+64,"Final",NA,NA,"V61 x V62",NA,NA,NA,NA,NA

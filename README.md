@@ -16,6 +16,15 @@ Suíte modular em **R** (pronta para rodar no **Google Colab**, sem montar o Goo
 | `Simulacao_Copa_Feminina_2027_Super_Otimizada.ipynb` | Motor extremo em C++17 via `Rcpp` + OpenMP (~1.177.024 Copas/s; 10.000.000 em 8,50 s no Colab 2 threads; est. 1 bilhão em ~14 min 10 s) | [Abrir](https://colab.research.google.com/github/ricardorocha86/copa-feminina-2027/blob/main/Simulacao_Copa_Feminina_2027_Super_Otimizada.ipynb) |
 | `Simulacao_Copa_Feminina_2027_Ultra_Otimizada_GPU.ipynb` | Motor GPU nativo em CUDA C++17 (`nvcc` + `.C()`, A100: ~1.030.927.835 Copas/s; 1 bilhão em 0,970 s; est. 100 bilhões em ~1 min 37 s) | [Abrir](https://colab.research.google.com/github/ricardorocha86/copa-feminina-2027/blob/main/Simulacao_Copa_Feminina_2027_Ultra_Otimizada_GPU.ipynb) |
 
+## Comparativo de Desempenho
+
+| Versão | Motor | Velocidade | Ganho | Tempo para 1 milhão | Tempo para 1 bilhão | Tempo para 1 trilhão |
+| :--- | :--- | :---: | :---: | :---: | :---: | :---: |
+| **Didática** (`em_R`) | Base R (laço passo a passo) | 115 Copas/s | 1× | ~2 h 25 min | ~100 dias | ~275 anos |
+| **Otimizada** (`Otimizada`) | Base R (vetorizado) | 56.721 Copas/s | 492× | 17,6 s | ~4 h 54 min | ~204 dias |
+| **Super Otimizada** (`Super_Otimizada`) | C++17 (`Rcpp` + OpenMP, 2 vCPUs) | 1.177.024 Copas/s | 10.217× | ~0,85 s | ~14 min 10 s | ~9,8 dias |
+| **Ultra Otimizada GPU** (`Ultra_Otimizada_GPU`) | CUDA C++17 (`nvcc` + GPU A100) | 1.030.927.835 Copas/s | 8.948.454× | ~1 ms | 0,97 s | ~16 min 10 s |
+
 ## Planilhas de entrada (leitura direta no R)
 
 ```r
